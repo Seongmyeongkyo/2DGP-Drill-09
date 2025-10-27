@@ -6,7 +6,7 @@ class Grass:
         self.image = load_image('grass.png')
 
     def draw(self):
-        self.image.draw(400, 0)
+        self.image.draw(400, 10)
 
     def update(self):
         pass
@@ -16,7 +16,7 @@ class Grass2:
         self.image = load_image('grass.png')
 
     def draw(self):
-        self.image.draw(400, 30)
+        self.image.draw(400, 35)
 
     def update(self):
         pass
